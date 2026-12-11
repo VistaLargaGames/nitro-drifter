@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796961853|1212862';
+const CACHE_VERSION = '1796988812|1400363';
 /** @type {string} */
 const CACHE_PREFIX = 'Nitro Drifter-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
