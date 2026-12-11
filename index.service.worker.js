@@ -4,9 +4,9 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797014265|1871230';
+const CACHE_VERSION = '1797017525|1893326';
 /** @type {string} */
-const CACHE_PREFIX = 'Octane Overdrive-sw-cache-';
+const CACHE_PREFIX = 'Nitro Drifter-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 /** @type {string} */
 const OFFLINE_URL = 'index.offline.html';
